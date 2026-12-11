@@ -1,0 +1,7 @@
+{
+  "dependencies": {
+    "framer-motion": "^15.0.2",
+    "lucide-react": "^1.89.0",
+    "react-hot-toast": "^2.6.1"
+  }
+}
