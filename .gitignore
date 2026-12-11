@@ -31,4 +31,15 @@ build/
 
 ### VS Code ###
 .vscode/
+.env/
+.application.properties
+
 .env
+.env.*
+!.env.example
+
+target/
+build/
+.idea/
+.vscode/
+*.log
